@@ -28,7 +28,7 @@ const LoginScreen = () => {
       navigation.navigate(Screens.MainTabs);
     } catch (err: any) {
       console.log(err.message);
-      setError(err?.message || 'Something went wrong');
+      setError(err?.message || 'Somethingg went wrong');
     }
   };
 
